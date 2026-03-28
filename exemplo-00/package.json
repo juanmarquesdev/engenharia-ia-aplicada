@@ -1,0 +1,9 @@
+{
+  "type": "module",
+  "scripts": {
+    "start": "TF_CPP_MIN_LOG_LEVEL=3 TF_ENABLE_ONEDNN_OPTS=0 node --no-deprecation --watch index.js"
+  },
+  "dependencies": {
+    "@tensorflow/tfjs-node": "4.22"
+  }
+}
